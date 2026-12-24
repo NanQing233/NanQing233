@@ -1,13 +1,13 @@
 # Hi! You can call me 南清/Nan-ching!
-- ###  OS: ![Windows 11](https://img.shields.io/badge/Windows_11-0078d4?style=for-the-badge&logo=windows-11&logoColor=white) ![mac OS](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=apple&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![Wear OS](https://img.shields.io/badge/-Wear%20OS-4285F4?style=for-the-badge&logo=wear-os&logoColor=white)
 
----
+### Tech Stack
 
-### Working On: 
-- Plugin Development: [![DeepSeek Harness](https://img.shields.io/badge/DEEPSEEK-HARNESS-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)](https://www.deepseek.com/harness/)
-- LLM Fine-tuning: [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/nanqing233)   [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/) ![LoRA](https://img.shields.io/badge/LoRA-8A2BE2?style=for-the-badge&logo=lora&logoColor=white) ![LM Studio](https://img.shields.io/badge/LM%20Studio-6F42C1?style=for-the-badge&logo=lmstudio&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=py,pytorch,powershell,vscode,androidstudio,git,cloudflare,gcp,)](https://skillicons.dev)
 
----
+![Windows 11](https://img.shields.io/badge/Windows_11-0078d4?style=for-the-badge&logo=windows-11&logoColor=white) ![mac OS](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=apple&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![Wear OS](https://img.shields.io/badge/-Wear%20OS-4285F4?style=for-the-badge&logo=wear-os&logoColor=white)
+
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nanqing233&show_icons=true&theme=radical&include_all_commits=true&count_private=true)
 
 <details>
 <summary><strong>About Issues Submitted Using AI</strong></summary>
@@ -19,3 +19,8 @@
 
 > No part of the above statement is AI-generated.
 </details>
+
+---
+<p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=nanqing233&logo=github" alt="Visitors">
+</p>
