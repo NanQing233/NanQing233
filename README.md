@@ -7,7 +7,7 @@
 ![Windows 11](https://img.shields.io/badge/Windows_11-0078d4?style=for-the-badge&logo=windows-11&logoColor=white) ![mac OS](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=apple&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![Wear OS](https://img.shields.io/badge/-Wear%20OS-4285F4?style=for-the-badge&logo=wear-os&logoColor=white)
 
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nanqing233&show_icons=true&theme=radical&include_all_commits=true&count_private=true)
+![Stats](https://github-stats-extended.vercel.app/api?username=NanQing233&show_icons=true)
 
 <details>
 <summary><strong>About Issues Submitted Using AI</strong></summary>
