@@ -22,5 +22,5 @@
 
 ---
 <p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=nanqing233&logo=github" alt="Visitors">
+  <img src="https://count.getloli.com/@catgirl?theme=original-new&padding=2&offset=0&align=top&scale=0.5&pixelated=1&darkmode=auto" alt="visitor count" />
 </p>
