@@ -1,8 +1,8 @@
 # Hi! You can call me 南清/Nan-ching!
-
+[![npm](https://img.shields.io/badge/npm-nanqing233-CB3837?style=flat&logo=npm&logoColor=white&labelColor=333333)](https://www.npmjs.com/~nanqing233) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white&labelColor=333333)](https://wa.me/+85263955364) [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white&labelColor=333333)](https://t.me/crisugabalin) [![X](https://img.shields.io/badge/南清-000000?style=flat&logo=x&logoColor=white&labelColor=333333)](https://x.com/crisugabalin) [![Bilibili](https://img.shields.io/badge/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9-%E5%8D%97%E6%B8%85awa-FB7299?style=flat&logo=bilibili&logoColor=white&labelColor=333333)](https://space.bilibili.com/529968461) [![Steam](https://img.shields.io/badge/Steam-南清-1B2838?style=flat&logo=steam&logoColor=white&labelColor=333333)](https://steamcommunity.com/profiles/76561199472231505/)
 ### Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=py,pytorch,powershell,vscode,androidstudio,git,cloudflare,gcp,)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,pytorch,powershell,vscode,androidstudio,git,docker,cloudflare,gcp,)](https://skillicons.dev)
 
 ![Windows 11](https://img.shields.io/badge/Windows_11-0078d4?style=for-the-badge&logo=windows-11&logoColor=white) ![mac OS](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=apple&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![Wear OS](https://img.shields.io/badge/-Wear%20OS-4285F4?style=for-the-badge&logo=wear-os&logoColor=white)
 
